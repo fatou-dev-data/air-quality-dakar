@@ -1,0 +1,10 @@
+elasticsearch==8.13.0
+pandas
+prophet
+scikit-learn
+numpy
+flask
+apscheduler
+requests
+python-dotenv
+sendgrid

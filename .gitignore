@@ -1,0 +1,10 @@
+.env
+data/*.csv
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+data/*.csv
+__pycache__/
+venv/
